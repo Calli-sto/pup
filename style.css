@@ -1,0 +1,49 @@
+.color {
+    width: 100%;
+    background-color: aqua;
+    display: flex;             
+    align-items: center;        
+    justify-content: center;    
+    height: 100px;              
+}
+.pup {
+    display: flex;              
+    align-items: center;        
+    justify-content: center;    
+    gap: 20px;   
+                
+}
+
+.pup h2 {
+    background-color: pink;     
+    width: 300px;              
+    height: 300px;             
+    display: flex;
+    align-items: center;        
+    justify-content: center;  
+} 
+.last {
+    width: 100%;
+    background-color: aqua;
+    display: flex;              
+    align-items: center;        
+    justify-content: center;    
+    height: 150px;              
+}
+.more{
+    text-align:center;
+}
+.img{
+   display: flex;              
+    align-items: center;       
+    justify-content: center;    
+    gap: 20px;           
+}
+.color h1 {
+    color: white;
+}
+
+/* bottom text */
+.last h3 {
+    color: white;
+}
